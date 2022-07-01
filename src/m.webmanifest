@@ -1,5 +1,5 @@
 {
-"name": "RGB Digital Rain", "short_name": "RGB DigitRain",
+"name": "RGB digital rain", "short_name": "RGB DigitRain",
 "description": "The Matrix \u0022falling code/letter rain\u0022 animation but RGB. No more monochromatic green!",
 "start_url": "https://Rudxain.github.io/RGB-digital-rain",
 "lang": "en",
@@ -7,8 +7,8 @@
 "background_color": "#000", "theme_color": "#000",
 "display": "fullscreen",
 "screenshots" : [{
-	"src": "../res/demo.png", "type": "image/png",
+	"src": "/res/demo.png", "type": "image/png",
 	"sizes": "1366x768", "platform": "wide",
-	"label": "Static demo of RGB Digital Rain"
+	"label": "Static demo of RGB digital rain"
 }]
 }
